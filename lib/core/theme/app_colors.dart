@@ -12,5 +12,6 @@ abstract final class AppColors {
   static const Color surface = Color(0xFFFFFFFF);
 
   static const Color danger = Color(0xFFEF4444);
+  static const Color success = Color(0xFF4BB543);
   static const Color ratingStar = Color(0xFFF59E0B);
 }
