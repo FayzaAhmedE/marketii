@@ -1,0 +1,43 @@
+import 'package:go_router/go_router.dart';
+import 'package:marketii/core/routing/app_routes.dart';
+import 'package:marketii/features/splash/presentation/view_model/splash_destination.dart';
+import 'package:marketii/features/splash/presentation/view_model/splash_view_model.dart';
+import 'package:marketii/features/splash/presentation/views/widgets/splash_view_body.dart';
+import 'package:material_ui/material_ui.dart';
+
+class SplashView extends StatefulWidget {
+  const SplashView({super.key});
+
+  @override
+  State<SplashView> createState() => _SplashViewState();
+}
+
+class _SplashViewState extends State<SplashView> {
+  late final SplashViewModel viewModel;
+
+  @override
+  void initState() {
+    super.initState();
+    viewModel = SplashViewModel();
+    startSplash();
+  }
+
+  Future<void> startSplash() async {
+    final destination = await viewModel.initialize();
+
+    if (!mounted) return;
+
+    switch (destination) {
+      case SplashDestination.onboarding:
+        context.go(AppRoutes.signup);
+        
+      case SplashDestination.signUp:
+        context.go(AppRoutes.signup);
+    }
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(body: SplashViewBody());
+  }
+}

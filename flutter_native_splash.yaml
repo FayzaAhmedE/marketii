@@ -75,11 +75,11 @@ flutter_native_splash:
   #image_dark_web:      assets/splash-invert-web.gif  
 
   # image alignment (default center if not specified, or speccified something else):
-  #android_gravity: center       # bottom, center, center_horizontal, center_vertical, 
+  android_gravity: center       # bottom, center, center_horizontal, center_vertical, 
   # clip_horizontal, clip_vertical, end, fill, fill_horizontal, fill_vertical, left, right, start, top. could also be a combination like `android_gravity: fill|clip_vertical`
   # This will fill the width while maintaining the image's vertical aspect ratio.
   # visit https://developer.android.com/reference/android/view/Gravity
-  #ios_content_mode: center      # scaleToFill, scaleAspectFit, scaleAspectFill, 
+  ios_content_mode: center      # scaleToFill, scaleAspectFit, scaleAspectFill, 
   # center, top, bottom, left, right, topLeft, topRight, bottomLeft, or bottomRight.
   # visit https://developer.apple.com/documentation/uikit/uiview/contentmode
   #web_image_mode: center        # center, contain, stretch, cover
@@ -116,7 +116,7 @@ flutter_native_splash:
 
   # hide notif bar on android. ios already hides it by default. 
   # Has no effect in web since web has no notification bar.
-  fullscreen: true                # default false
+  fullscreen: false                # default false
   # if you dont want to hide notif bar, for android just set this to false,
   # but for ios, add this to your flutter main():
   # WidgetsFlutterBinding.ensureInitialized(); 
@@ -147,7 +147,7 @@ flutter_native_splash:
     # with background: 960×960 px (fit within circle 640px in diameter)    
     # without background: 1152×1152 px (fit within circle 768px in diameter)
     # ensure that the most important design elements of your image are placed within a circular area 
-    image: assets/images/Logo_Splash_Screen.png  
+    image: assets/images/Logo_Splash_Screen.png
     # image_dark: assets/images/logo/logo-splash2.png  
 
     # center-logo background color
