@@ -1,8 +1,9 @@
 import 'package:go_router/go_router.dart';
+import 'package:marketii/core/di/service_locator.dart';
 import 'package:marketii/core/routing/app_routes.dart';
 import 'package:marketii/features/splash/presentation/view_model/splash_destination.dart';
 import 'package:marketii/features/splash/presentation/view_model/splash_view_model.dart';
-import 'package:marketii/features/splash/presentation/views/widgets/splash_view_body.dart';
+import 'package:marketii/features/splash/presentation/widgets/splash_view_body.dart';
 import 'package:material_ui/material_ui.dart';
 
 class SplashView extends StatefulWidget {
@@ -18,7 +19,7 @@ class _SplashViewState extends State<SplashView> {
   @override
   void initState() {
     super.initState();
-    viewModel = SplashViewModel();
+    viewModel = serviceLocator.get<SplashViewModel>();
     startSplash();
   }
 
