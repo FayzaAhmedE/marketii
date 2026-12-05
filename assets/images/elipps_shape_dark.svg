@@ -1,0 +1,21 @@
+<svg width="312" height="219" viewBox="0 0 312 219" fill="none" xmlns="http://www.w3.org/2000/svg">
+<mask id="stroke0_570_7669" maskUnits="userSpaceOnUse" x="16.5" y="11.5" width="279" height="196" fill="black">
+<rect fill="white" x="16.5" y="11.5" width="279" height="196"/>
+<path d="M293.5 109.5C293.5 162.519 231.939 205.5 156 205.5C80.0608 205.5 18.5 162.519 18.5 109.5C18.5 56.4807 80.0608 13.5 156 13.5C231.939 13.5 293.5 56.4807 293.5 109.5Z"/>
+</mask>
+<ellipse cx="156" cy="109.5" rx="137.5" ry="96" stroke-width="3" stroke="#002B7F" mask="url(#stroke0_570_7669)"/>
+<mask id="stroke1_570_7669" maskUnits="userSpaceOnUse" x="7.5" y="5.5" width="297" height="208" fill="black">
+<rect fill="white" x="7.5" y="5.5" width="297" height="208"/>
+<path d="M302.5 109.5C302.5 165.833 236.91 211.5 156 211.5C75.0903 211.5 9.5 165.833 9.5 109.5C9.5 53.167 75.0903 7.5 156 7.5C236.91 7.5 302.5 53.167 302.5 109.5Z"/>
+</mask>
+<ellipse cx="156" cy="109.5" rx="146.5" ry="102" stroke-width="3" stroke="#002B7F" mask="url(#stroke1_570_7669)"/>
+<mask id="stroke2_570_7669" maskUnits="userSpaceOnUse" x="-0.5" y="-0.5" width="313" height="220" fill="black">
+<rect fill="white" x="-0.5" y="-0.5" width="313" height="220"/>
+<path d="M310.5 109.5C310.5 169.147 241.328 217.5 156 217.5C70.672 217.5 1.5 169.147 1.5 109.5C1.5 49.8532 70.672 1.5 156 1.5C241.328 1.5 310.5 49.8532 310.5 109.5Z"/>
+</mask>
+<ellipse cx="156" cy="109.5" rx="154.5" ry="108" stroke-width="3" stroke="#002B7F" mask="url(#stroke2_570_7669)"/>
+<circle cx="26" cy="172" r="10.5" fill="#8CB3FF"/>
+<circle cx="36.5" cy="58.5" r="8" fill="#8CB3FF"/>
+<circle cx="280" cy="60" r="9.5" fill="#8CB3FF"/>
+<circle cx="259" cy="182" r="11.5" fill="#8CB3FF"/>
+</svg>
