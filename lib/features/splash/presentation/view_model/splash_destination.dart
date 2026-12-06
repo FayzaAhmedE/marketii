@@ -1,4 +1,4 @@
 enum SplashDestination {
   onboarding,
-  signUp,
+  login,
 }

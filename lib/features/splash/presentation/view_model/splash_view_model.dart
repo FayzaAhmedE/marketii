@@ -11,7 +11,7 @@ class SplashViewModel {
     await Future.delayed(Duration(seconds: 3));
 
     if (hasSeen) {
-      return SplashDestination.signUp;
+      return SplashDestination.login;
     } else {
       return SplashDestination.onboarding;
     }
