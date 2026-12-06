@@ -26,7 +26,7 @@ class CustomElevatedButton extends StatelessWidget {
           style: ElevatedButton.styleFrom(
             backgroundColor: bgColor,
             shape: RoundedRectangleBorder(
-              borderRadius: BorderRadius.circular(12), // Corner radius size
+              borderRadius: BorderRadius.circular(14),
             ),
             textStyle: const TextStyle(fontWeight: FontWeight.w500),
           ),
