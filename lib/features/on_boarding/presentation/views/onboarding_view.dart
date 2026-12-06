@@ -6,7 +6,6 @@ import 'package:marketii/core/theme/app_colors.dart';
 import 'package:marketii/core/widgets/custom_elevated_button.dart';
 import 'package:marketii/features/on_boarding/data/models/onboarding_model.dart';
 import 'package:marketii/features/on_boarding/data/repos/onboarding_repo.dart';
-import 'package:marketii/features/on_boarding/data/repos/onboarding_repo_imps.dart';
 import 'package:marketii/features/on_boarding/presentation/widgets/onboarding_view_body.dart';
 import 'package:material_ui/material_ui.dart';
 
