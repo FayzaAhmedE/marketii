@@ -23,7 +23,9 @@ class _SignUpViewBodyState extends State<SignUpViewBody> {
       child: SingleChildScrollView(
         child: Column(
           children: [
-            Image.asset(AppAssets.logo, width: 187),
+            Align(
+              alignment: Alignment.topCenter,
+              child: Image.asset(AppAssets.logo, width: 187)),
             Align(
               alignment: Alignment.centerLeft,
               child: Text(
@@ -31,7 +33,7 @@ class _SignUpViewBodyState extends State<SignUpViewBody> {
                 style: AppTextStyles.style12_500.copyWith(fontSize: 12),
               ),
             ),
-            TextFormFieldWidget(
+            const TextFormFieldWidget(
               hint: AppStrings.fullNameHint,
               icon: AppAssets.nameIcon,
             ),
@@ -42,7 +44,7 @@ class _SignUpViewBodyState extends State<SignUpViewBody> {
                 style: AppTextStyles.style12_500.copyWith(fontSize: 12),
               ),
             ),
-            TextFormFieldWidget(
+            const TextFormFieldWidget(
               hint: AppStrings.usernameLabel,
               icon: AppAssets.userIcon,
             ),
@@ -53,7 +55,7 @@ class _SignUpViewBodyState extends State<SignUpViewBody> {
                 style: AppTextStyles.style12_500.copyWith(fontSize: 12),
               ),
             ),
-            TextFormFieldWidget(
+            const TextFormFieldWidget(
               hint: AppStrings.phoneNumberHint,
               icon: AppAssets.phoneIcon,
             ),
@@ -64,7 +66,7 @@ class _SignUpViewBodyState extends State<SignUpViewBody> {
                 style: AppTextStyles.style12_500.copyWith(fontSize: 12),
               ),
             ),
-            TextFormFieldWidget(
+            const TextFormFieldWidget(
               hint: AppStrings.emailHint,
               icon: AppAssets.emailIcon,
             ),
@@ -124,11 +126,13 @@ class _SignUpViewBodyState extends State<SignUpViewBody> {
                 alignment: Alignment.center,
                 child: Text(
                   AppStrings.orContinueWith,
-                  style: AppTextStyles.textStyle12_400.copyWith(color: AppColors.textSecondary),
+                  style: AppTextStyles.textStyle12_400.copyWith(
+                    color: AppColors.textSecondary,
+                  ),
                 ),
               ),
             ),
-            SocialMediaWidget(),
+            const SocialMediaWidget(),
           ],
         ),
       ),

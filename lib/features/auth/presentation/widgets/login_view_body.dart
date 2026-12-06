@@ -27,7 +27,7 @@ class _SignUpViewBodyState extends State<LoginViewBody> {
           children: [
             Image.asset(AppAssets.logo, width: 272),
 
-            TextFormFieldWidget(
+            const TextFormFieldWidget(
               hint: AppStrings.usernameOrEmailHint,
               icon: AppAssets.emailIcon,
             ),
@@ -63,17 +63,22 @@ class _SignUpViewBodyState extends State<LoginViewBody> {
                     color: AppColors.textSecondary,
                   ),
                 ),
-                Spacer(),
-                Text(
-                  AppStrings.forgotPassword,
-                  style: AppTextStyles.textStyle12_400.copyWith(
-                    color: AppColors.primaryBlue,
-                    fontWeight: FontWeight.w500,
+                const Spacer(),
+                InkWell(
+                  onTap: () {
+                    context.push(AppRoutes.forgetPasswordWithPhone);
+                  },
+                  child: Text(
+                    AppStrings.forgotPasswordQuestion,
+                    style: AppTextStyles.textStyle12_400.copyWith(
+                      color: AppColors.primaryBlue,
+                      fontWeight: FontWeight.w500,
+                    ),
                   ),
                 ),
               ],
             ),
-            SizedBox(height: 20,),
+            const SizedBox(height: 20),
             CustomElevatedButton(
               text: AppStrings.logIn,
               bgColor: AppColors.primaryBlue,
@@ -93,7 +98,7 @@ class _SignUpViewBodyState extends State<LoginViewBody> {
                 ),
               ),
             ),
-            SocialMediaWidget(),
+            const SocialMediaWidget(),
             Padding(
               padding: const EdgeInsets.symmetric(vertical: 9),
               child: Align(

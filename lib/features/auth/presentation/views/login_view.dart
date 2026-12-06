@@ -15,8 +15,8 @@ class LoginView extends StatelessWidget {
             border: Border.all(color: AppColors.lightBlue),
             borderRadius: BorderRadius.circular(14),
           ),
-          child: Padding(
-            padding: const EdgeInsets.all(10),
+          child: const Padding(
+            padding: EdgeInsets.all(10),
             child: Text(
               AppStrings.skip,
               style: TextStyle(
@@ -29,9 +29,9 @@ class LoginView extends StatelessWidget {
         ),
         scrolledUnderElevation: 0,
       ),
-      body: Padding(
-        padding: const EdgeInsets.symmetric(horizontal: 15),
-        child: const LoginViewBody(),
+      body: const Padding(
+        padding: EdgeInsets.symmetric(horizontal: 15),
+        child: LoginViewBody(),
       ),
     );
   }

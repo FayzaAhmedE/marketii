@@ -34,7 +34,7 @@ abstract final class AppStrings {
   // Auth: Login & Sign Up
   static const String usernameOrEmailHint = 'Username or Email';
   static const String rememberMe = 'Remember Me';
-  static const String forgotPassword = 'Forgot Password?';
+  static const String forgotPassword = 'Forgot Password';
   static const String forgotPasswordQuestion = 'Forgot Password?';
   static const String logIn = 'Log In';
   static const String signIn = 'Sign In';

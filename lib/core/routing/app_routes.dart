@@ -1,16 +1,16 @@
 abstract final class AppRoutes {
-  static final String splash = '/splash';
-  static final String onBoarding = '/onBoarding';
-  static final String login = '/login';
-  static final String signup = '/signup';
-  static final String forgetPasswordWithPhone = '/forgetPasswordWithPhone';
-  static final String forgetPasswordWithEmail = '/forgetPasswordWithEmail';
-  static final String verificationCode = '/verificationCode';
-  static final String home = '/home';
-  static final String cart = '/cart';
-  static final String checkout = '/checkout';
-  static final String notFound = '/notFound';
-  static final String favorite = '/favorite';
-  static final String search = '/search';
-  static final String profile = '/favorite';
+  static const String splash = '/splash';
+  static const String onBoarding = '/onBoarding';
+  static const String login = '/login';
+  static const String signup = '/signup';
+  static const String forgetPasswordWithPhone = '/forgetPasswordWithPhone';
+  static const String forgetPasswordWithEmail = '/forgetPasswordWithEmail';
+  static const String verificationCode = '/verificationCode';
+  static const String home = '/home';
+  static const String cart = '/cart';
+  static const String checkout = '/checkout';
+  static const String notFound = '/notFound';
+  static const String favorite = '/favorite';
+  static const String search = '/search';
+  static const String profile = '/favorite';
 }
