@@ -1,5 +1,6 @@
+import 'package:go_router/go_router.dart';
 import 'package:marketii/core/theme/app_colors.dart';
-import 'package:marketii/features/auth/signup/presentation/widgets/signup_view_body.dart';
+import 'package:marketii/features/auth/presentation/widgets/signup_view_body.dart';
 import 'package:material_ui/material_ui.dart';
 
 class SignUpView extends StatelessWidget {
@@ -9,6 +10,7 @@ class SignUpView extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
+        automaticallyImplyLeading : false,
         title: Container(
           width: 48,
           height: 48,
@@ -17,7 +19,9 @@ class SignUpView extends StatelessWidget {
             border: BoxBorder.all(color: AppColors.lightBlue),
           ),
           child: IconButton(
-            onPressed: () {},
+            onPressed: () {
+              context.pop();
+            },
             icon: Icon(Icons.arrow_back_ios_sharp),
             iconSize: 20,
           ),
