@@ -1,4 +1,5 @@
-
+import 'package:marketii/core/theme/app_colors.dart';
+import 'package:marketii/features/auth/signup/presentation/widgets/signup_view_body.dart';
 import 'package:material_ui/material_ui.dart';
 
 class SignUpView extends StatelessWidget {
@@ -8,8 +9,24 @@ class SignUpView extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        backgroundColor: Colors.green,
-        title: Text('Sign UP'),
+        title: Container(
+          width: 48,
+          height: 48,
+          decoration: BoxDecoration(
+            borderRadius: BorderRadius.circular(999),
+            border: BoxBorder.all(color: AppColors.lightBlue),
+          ),
+          child: IconButton(
+            onPressed: () {},
+            icon: Icon(Icons.arrow_back_ios_sharp),
+            iconSize: 20,
+          ),
+        ),
+        scrolledUnderElevation: 0,
+      ),
+      body: Padding(
+        padding: const EdgeInsets.symmetric(horizontal: 15),
+        child: const SignUpViewBody(),
       ),
     );
   }

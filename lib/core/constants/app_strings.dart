@@ -49,6 +49,7 @@ abstract final class AppStrings {
   static const String usernameLabel = 'Username';
   static const String usernameHint = 'Username';
   static const String phoneNumberLabel = 'Phone Number';
+  static const String phoneNumberHint = '+20 1501142409';
   static const String emailLabel = 'Email';
   static const String emailHint = 'You@gmail.com';
   static const String passwordLabel = 'Password';

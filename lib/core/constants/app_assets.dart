@@ -6,9 +6,16 @@ abstract final class AppAssets {
 
   static const String poppinsFont = 'Poppins';
 
-  static const String appleIcon = '$iconsPath/apple.png';
-  static const String facebookIcon = '$iconsPath/facebook.png';
-  static const String googleIcon = '$iconsPath/google.png';
+  static const String appleIcon = '$iconsPath/Apple_Icon.png';
+  static const String facebookIcon = '$iconsPath/Facebok_Icon.png';
+  static const String googleIcon = '$iconsPath/Google_Icon.png';
+  static const String emailIcon = '$iconsPath/Email_Icon.png';
+  static const String phoneIcon = '$iconsPath/Phone_Icon.png';
+  static const String searchIcon = '$iconsPath/Search_Icons_UIA.png';
+  static const String heartIcon = '$iconsPath/Heart_Icon.png';
+  static const String userIcon = '$iconsPath/User_Icon.png';
+  static const String passwordIcon = '$iconsPath/Password_Icon.png';
+  static const String nameIcon = '$iconsPath/Name_Icon.png';
 
   static const String ellipseShapeDark = '$imagesPath/ellipse_shape_dark.png';
   static const String ellipseShapeLight = '$imagesPath/ellipse_shape_light.png';

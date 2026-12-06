@@ -19,7 +19,13 @@ abstract final class AppTextStyles {
     fontSize: 16,
     height: 1.36,
   );
-  static final TextStyle textField12_400 = TextStyle(
+  static final TextStyle style12_500 = TextStyle(
+    color: AppColors.primaryDark,
+    fontWeight: FontWeight.w500,
+    fontSize: 12,
+    height: 1.36,
+  );
+  static final TextStyle textStyle12_400 = TextStyle(
     color: AppColors.textField,
     fontWeight: FontWeight.w400,
     fontSize: 12,

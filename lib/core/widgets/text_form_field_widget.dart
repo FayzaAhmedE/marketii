@@ -1,3 +1,5 @@
+import 'package:marketii/core/theme/app_colors.dart';
+import 'package:marketii/core/theme/app_text_styles.dart';
 import 'package:material_ui/material_ui.dart';
 
 class TextFormFieldWidget extends StatelessWidget {
@@ -5,20 +7,24 @@ class TextFormFieldWidget extends StatelessWidget {
     super.key,
     required this.hint,
     this.onChanged,
-    this.icon,
+    required this.icon,
     this.obscureText = false,
     this.onIconPressed,
     this.validator,
-    this.textInputType = TextInputType.text
+    this.suffixIcon,
+    this.textInputType = TextInputType.text,
+    this.suffixIconColor,
   });
 
   final String hint;
   final Function(String)? onChanged;
-  final Widget? icon;
+  final String icon;
+  final IconData? suffixIcon;
   final bool obscureText;
   final VoidCallback? onIconPressed;
   final String? Function(String?)? validator;
   final TextInputType textInputType;
+  final Color? suffixIconColor;
 
   @override
   Widget build(BuildContext context) {
@@ -29,26 +35,30 @@ class TextFormFieldWidget extends StatelessWidget {
         onChanged: onChanged,
         validator: validator,
         obscureText: obscureText,
-        style: const TextStyle(color: Colors.white),
+        style: TextStyle(color: AppColors.textField),
         decoration: InputDecoration(
-          suffixIcon: icon != null
-              ? IconButton(onPressed: onIconPressed, icon: icon!)
+          suffixIcon: suffixIcon != null
+              ? IconButton(
+                  onPressed: onIconPressed,
+                  icon: Icon(suffixIcon, size: 18),
+                )
               : null,
-          suffixIconColor: Colors.white,
+          suffixIconColor: suffixIconColor,
+          prefixIcon: Image.asset(icon, width: 16),
           hintText: hint,
-          hintStyle: const TextStyle(color: Colors.grey),
+          hintStyle: AppTextStyles.textStyle12_400,
           border: const OutlineInputBorder(),
-          enabledBorder: const OutlineInputBorder(
-            borderSide: BorderSide(color: Colors.white),
-            borderRadius: BorderRadius.all(Radius.circular(12)),
+          enabledBorder: OutlineInputBorder(
+            borderSide: BorderSide(color: AppColors.lightBlue),
+            borderRadius: BorderRadius.all(Radius.circular(10)),
           ),
           focusedBorder: const OutlineInputBorder(
             borderSide: BorderSide(color: Colors.green),
-            borderRadius: BorderRadius.all(Radius.circular(12)),
+            borderRadius: BorderRadius.all(Radius.circular(10)),
           ),
           errorBorder: const OutlineInputBorder(
             borderSide: BorderSide(color: Colors.red),
-            borderRadius: BorderRadius.all(Radius.circular(12)),
+            borderRadius: BorderRadius.all(Radius.circular(10)),
           ),
         ),
       ),
