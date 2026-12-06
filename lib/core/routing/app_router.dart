@@ -1,6 +1,7 @@
 import 'package:go_router/go_router.dart';
 import 'package:marketii/core/routing/app_routes.dart';
 import 'package:marketii/features/auth/signup/presentation/views/signup_view.dart';
+import 'package:marketii/features/on_boarding/presentation/views/onboarding_view.dart';
 import 'package:marketii/features/splash/presentation/views/splash_view.dart';
 
 abstract final class AppRouter {
@@ -11,6 +12,12 @@ abstract final class AppRouter {
         path: '/',
         builder: (context, state) {
           return SplashView();
+        },
+      ),
+      GoRoute(
+        path: AppRoutes.onBoarding,
+        builder: (context, state) {
+          return OnboardingView();
         },
       ),
       GoRoute(

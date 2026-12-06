@@ -4,6 +4,7 @@ abstract final class AppColors {
   static const Color primaryDark = Color(0xff001640);
   static const Color primaryBlue = Color(0xff3F80FF);
   static const Color softBlue = Color(0xff659AFF);
+  static const Color lightBlue = Color(0xffB2CCFF);
 
   static const Color textField = Color(0xff929BAB);
   static const Color buttonLabel = Color(0xFFFFFFFF);

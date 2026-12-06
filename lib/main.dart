@@ -3,8 +3,10 @@ import 'package:marketii/core/routing/app_router.dart';
 import 'package:marketii/core/theme/app_theme.dart';
 import 'package:material_ui/material_ui.dart';
 
-void main() {
-  configureDependencies();
+Future<void> main() async {
+  WidgetsFlutterBinding.ensureInitialized();
+
+  await configureDependencies();
   runApp(const Marketi());
 }
 
