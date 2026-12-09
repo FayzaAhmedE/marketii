@@ -1,5 +1,6 @@
 import 'package:go_router/go_router.dart';
 import 'package:marketii/core/routing/app_routes.dart';
+import 'package:marketii/features/auth/presentation/views/congratulations_view.dart';
 import 'package:marketii/features/auth/presentation/views/create_new_password_view.dart';
 import 'package:marketii/features/auth/presentation/views/forget_password_email_view.dart';
 import 'package:marketii/features/auth/presentation/views/forget_password_phone_view.dart';
@@ -71,7 +72,7 @@ abstract final class AppRouter {
       GoRoute(
         path: AppRoutes.congratulations,
         builder: (context, state) {
-          return const VerificationCodePhoneView();
+          return const CongratulationsView();
         },
       ),
     ],

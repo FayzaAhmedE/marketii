@@ -6,7 +6,6 @@ import 'package:marketii/core/theme/app_colors.dart';
 import 'package:marketii/core/theme/app_text_styles.dart';
 import 'package:marketii/core/widgets/custom_elevated_button.dart';
 import 'package:marketii/core/widgets/text_form_field_widget.dart';
-import 'package:marketii/core/widgets/social_media_widget.dart';
 import 'package:material_ui/material_ui.dart';
 
 class CreateNewPasswordViewBody extends StatefulWidget {
