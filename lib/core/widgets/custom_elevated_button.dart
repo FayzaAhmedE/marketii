@@ -20,7 +20,7 @@ class CustomElevatedButton extends StatelessWidget {
       child: Container(
         width: double.infinity,
         height: 50,
-        decoration: BoxDecoration(borderRadius: BorderRadius.circular(12)),
+        decoration: BoxDecoration(borderRadius: BorderRadius.circular(14)),
         child: ElevatedButton(
           onPressed: onPressed,
           style: ElevatedButton.styleFrom(

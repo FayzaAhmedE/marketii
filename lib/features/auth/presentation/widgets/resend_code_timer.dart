@@ -1,3 +1,4 @@
+import 'package:marketii/core/constants/app_strings.dart';
 import 'package:marketii/core/theme/app_text_styles.dart';
 import 'package:material_ui/material_ui.dart';
 
@@ -55,22 +56,38 @@ class _ResendCodeTimerWidgetState extends State<ResendCodeTimerWidget> {
 
   @override
   Widget build(BuildContext context) {
+    final canResend = remainingSeconds == 0;
     return Column(
       children: [
-        (remainingSeconds > 0)
-            ? Text(
-                formattedTime,
-                style: AppTextStyles.bodyMedium16_500.copyWith(
-                  fontWeight: FontWeight.w600,
-                ),
-              )
-            : Text(
-                '00:00',
-                style: AppTextStyles.bodyMedium16_500.copyWith(
-                  fontWeight: FontWeight.w600,
-                ),
-              ),
+        if (!canResend)
+          Text(
+            formattedTime,
+            style: AppTextStyles.bodyMedium16_500.copyWith(
+              fontWeight: FontWeight.w600,
+            ),
+          ),
+        if (remainingSeconds == 0)
+          Text(
+            '00:00',
+            style: AppTextStyles.bodyMedium16_500.copyWith(
+              fontWeight: FontWeight.w600,
+            ),
+          ),
         const SizedBox(height: 8),
+        TextButton(
+          onPressed: canResend
+              ? () {
+                  widget.onResend();
+                  startTimer();
+                }
+              : null,
+          child: Text(
+            AppStrings.resendCode,
+            style: AppTextStyles.bodyMedium16_500.copyWith(
+              fontWeight: FontWeight.w600,
+            ),
+          ),
+        ),
       ],
     );
   }

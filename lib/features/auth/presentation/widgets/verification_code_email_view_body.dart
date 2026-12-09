@@ -1,5 +1,7 @@
+import 'package:go_router/go_router.dart';
 import 'package:marketii/core/constants/app_assets.dart';
 import 'package:marketii/core/constants/app_strings.dart';
+import 'package:marketii/core/routing/app_routes.dart';
 import 'package:marketii/core/theme/app_colors.dart';
 import 'package:marketii/core/theme/app_text_styles.dart';
 import 'package:marketii/core/widgets/custom_elevated_button.dart';
@@ -35,21 +37,15 @@ class VerificationCodeEmailViewBody extends StatelessWidget {
             text: AppStrings.verifyCode,
             bgColor: AppColors.primaryBlue,
             textColor: AppColors.buttonLabel,
-            onPressed: () {},
+            onPressed: () {
+              context.push(AppRoutes.createNewPassword);
+            },
           ),
 
           const SizedBox(height: 22),
           ResendCodeTimerWidget(seconds: 60, onResend: () {}),
           const SizedBox(height: 22),
-          InkWell(
-            onTap: () {},
-            child: Text(
-              AppStrings.resendCode,
-              style: AppTextStyles.bodyMedium16_500.copyWith(
-                fontWeight: FontWeight.w600,
-              ),
-            ),
-          ),
+          
         ],
       ),
     );
