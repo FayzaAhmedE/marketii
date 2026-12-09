@@ -14,17 +14,17 @@ class OnboardingModel {
 }
 
 List<OnboardingModel> kOnboardingPages = [
-  OnboardingModel(
+  const OnboardingModel(
     title: AppStrings.onboardingTitle1,
     subtitle: AppStrings.onboardingDesc1,
     imgPath: AppAssets.onboarding1,
   ),
-  OnboardingModel(
+  const OnboardingModel(
     title: AppStrings.onboardingTitle2,
     subtitle: AppStrings.onboardingDesc2,
     imgPath: AppAssets.onboarding2,
   ),
-  OnboardingModel(
+  const OnboardingModel(
     title: AppStrings.onboardingTitle3,
     subtitle: AppStrings.onboardingDesc3,
     imgPath: AppAssets.onboarding3,

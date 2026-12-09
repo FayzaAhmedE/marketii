@@ -13,51 +13,56 @@ class ForgetPasswordPhoneViewBody extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Column(
-      mainAxisAlignment: MainAxisAlignment.center,
-      crossAxisAlignment: CrossAxisAlignment.center,
-      children: [
-        Image.asset(AppAssets.forgotPasswordPhone),
-        const Padding(
-          padding: EdgeInsets.symmetric(horizontal: 40, vertical: 22),
-          child: Text(
-            AppStrings.forgotPasswordPhoneDesc,
-            style: AppTextStyles.bodyMedium16_500,
-            textAlign: TextAlign.center,
-          ),
-        ),
-        Align(
-          alignment: Alignment.centerLeft,
-          child: Text(
-            AppStrings.phoneNumberLabel,
-            style: AppTextStyles.style12_500.copyWith(fontSize: 12),
-          ),
-        ),
-        const TextFormFieldWidget(
-          hint: AppStrings.phoneNumberHint,
-          icon: AppAssets.phoneIcon,
-        ),
-        const SizedBox(height: 22),
-        CustomElevatedButton(
-          text: AppStrings.sendCode,
-          bgColor: AppColors.primaryBlue,
-          textColor: AppColors.buttonLabel,
-          onPressed: () {},
-        ),
-        const SizedBox(height: 22),
-        InkWell(
-          onTap: () {
-            context.push(AppRoutes.forgetPasswordWithEmail);
-          },
-          child: Text(
-            AppStrings.tryAnotherWay,
-            style: AppTextStyles.bodyMedium16_500.copyWith(
-              color: AppColors.primaryBlue,
-              fontWeight: FontWeight.w600,
+    return SingleChildScrollView(
+      child: Column(
+        mainAxisAlignment: MainAxisAlignment.start,
+        crossAxisAlignment: CrossAxisAlignment.center,
+        children: [
+          const SizedBox(height: 44),
+          Image.asset(AppAssets.forgotPasswordPhone),
+          const Padding(
+            padding: EdgeInsets.symmetric(horizontal: 40, vertical: 22),
+            child: Text(
+              AppStrings.forgotPasswordPhoneDesc,
+              style: AppTextStyles.bodyMedium16_500,
+              textAlign: TextAlign.center,
             ),
           ),
-        ),
-      ],
+          Align(
+            alignment: Alignment.centerLeft,
+            child: Text(
+              AppStrings.phoneNumberLabel,
+              style: AppTextStyles.style12_500.copyWith(fontSize: 12),
+            ),
+          ),
+          const TextFormFieldWidget(
+            hint: AppStrings.phoneNumberHint,
+            icon: AppAssets.phoneIcon,
+          ),
+          const SizedBox(height: 22),
+          CustomElevatedButton(
+            text: AppStrings.sendCode,
+            bgColor: AppColors.primaryBlue,
+            textColor: AppColors.buttonLabel,
+            onPressed: () {
+              context.push(AppRoutes.verificationCodePhone);
+            },
+          ),
+          const SizedBox(height: 22),
+          InkWell(
+            onTap: () {
+              context.push(AppRoutes.forgetPasswordWithEmail);
+            },
+            child: Text(
+              AppStrings.tryAnotherWay,
+              style: AppTextStyles.bodyMedium16_500.copyWith(
+                color: AppColors.primaryBlue,
+                fontWeight: FontWeight.w600,
+              ),
+            ),
+          ),
+        ],
+      ),
     );
   }
 }

@@ -5,7 +5,7 @@ import 'package:material_ui/material_ui.dart';
 abstract final class AppTheme {
   static final ThemeData appLightTheme = ThemeData(
     brightness: Brightness.light,
-    colorScheme: ColorScheme.light(
+    colorScheme: const ColorScheme.light(
       primary: AppColors.primaryBlue,
       error: AppColors.danger,
     ),
@@ -14,7 +14,7 @@ abstract final class AppTheme {
   );
   static final ThemeData appDarkTheme = ThemeData(
     brightness: Brightness.dark,
-    colorScheme: ColorScheme.dark(
+    colorScheme: const ColorScheme.dark(
       primary: Colors.white,
       error: AppColors.danger,
     ),

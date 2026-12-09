@@ -8,7 +8,7 @@ class SplashViewModel {
   var hasSeen = serviceLocator<OnboardingRepo>().hasSeenOnboarding();
 
   Future<SplashDestination> initialize() async {
-    await Future.delayed(Duration(seconds: 3));
+    await Future.delayed(const Duration(seconds: 3));
 
     if (hasSeen) {
       return SplashDestination.login;

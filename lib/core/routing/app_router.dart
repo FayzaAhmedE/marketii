@@ -4,6 +4,8 @@ import 'package:marketii/features/auth/presentation/views/forget_password_email_
 import 'package:marketii/features/auth/presentation/views/forget_password_phone_view.dart';
 import 'package:marketii/features/auth/presentation/views/login_view.dart';
 import 'package:marketii/features/auth/presentation/views/signup_view.dart';
+import 'package:marketii/features/auth/presentation/views/verification_code_email_view.dart';
+import 'package:marketii/features/auth/presentation/views/verification_code_phone_view.dart';
 import 'package:marketii/features/on_boarding/presentation/views/onboarding_view.dart';
 import 'package:marketii/features/splash/presentation/views/splash_view.dart';
 
@@ -45,6 +47,18 @@ abstract final class AppRouter {
         path: AppRoutes.forgetPasswordWithEmail,
         builder: (context, state) {
           return const ForgetPasswordEmailView();
+        },
+      ),
+      GoRoute(
+        path: AppRoutes.verificationCodeEmail,
+        builder: (context, state) {
+          return const VerificationCodeEmailView();
+        },
+      ),
+      GoRoute(
+        path: AppRoutes.verificationCodePhone,
+        builder: (context, state) {
+          return const VerificationCodePhoneView();
         },
       ),
     ],

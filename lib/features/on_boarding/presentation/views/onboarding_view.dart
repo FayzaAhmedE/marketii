@@ -75,7 +75,7 @@ class _OnboardingViewState extends State<OnboardingView> {
                     completeOnboarding();
                   } else {
                     pageController.nextPage(
-                      duration: Duration(milliseconds: 600),
+                      duration: const Duration(milliseconds: 600),
                       curve: Curves.easeInOut,
                     );
                   }

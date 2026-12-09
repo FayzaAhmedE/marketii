@@ -64,7 +64,7 @@ abstract final class AppStrings {
   static const String tryAnotherWay = 'Try Another Way';
 
   static const String verificationCodeTitle = 'Verification Code';
-  static const String enterFourDigitCode = 'Please enter the 4 digit code';
+  static const String enterFourDigitCode = 'Please enter the 4 digit code sent to: ';
   static const String sentTo = 'sent to: ';
   static const String verifyCode = 'Verify Code';
   static const String resendCode = 'Resend Code';

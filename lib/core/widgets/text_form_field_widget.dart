@@ -35,7 +35,7 @@ class TextFormFieldWidget extends StatelessWidget {
         onChanged: onChanged,
         validator: validator,
         obscureText: obscureText,
-        style: TextStyle(color: AppColors.textField),
+        style: const TextStyle(color: AppColors.textField),
         decoration: InputDecoration(
           suffixIcon: suffixIcon != null
               ? IconButton(
@@ -48,7 +48,7 @@ class TextFormFieldWidget extends StatelessWidget {
           hintText: hint,
           hintStyle: AppTextStyles.textStyle12_400,
           border: const OutlineInputBorder(),
-          enabledBorder: OutlineInputBorder(
+          enabledBorder: const OutlineInputBorder(
             borderSide: BorderSide(color: AppColors.lightBlue),
             borderRadius: BorderRadius.all(Radius.circular(10)),
           ),

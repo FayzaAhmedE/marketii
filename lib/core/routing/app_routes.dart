@@ -5,7 +5,8 @@ abstract final class AppRoutes {
   static const String signup = '/signup';
   static const String forgetPasswordWithPhone = '/forgetPasswordWithPhone';
   static const String forgetPasswordWithEmail = '/forgetPasswordWithEmail';
-  static const String verificationCode = '/verificationCode';
+  static const String verificationCodeEmail = '/verificationCodeEmail';
+  static const String verificationCodePhone = '/verificationCodephone';
   static const String home = '/home';
   static const String cart = '/cart';
   static const String checkout = '/checkout';

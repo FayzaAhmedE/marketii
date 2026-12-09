@@ -28,11 +28,11 @@ class OnboardingViewBody extends StatelessWidget {
             child: Image.asset(onBoardingPage.imgPath),
           ),
         ),
-        SizedBox(height: 40),
+        const SizedBox(height: 40),
         PageDotsIndicators(currentIndex: currentIndex),
-        SizedBox(height: 26),
+        const SizedBox(height: 26),
         Text(onBoardingPage.title, style: AppTextStyles.sectionTitle20_600),
-        SizedBox(height: 34),
+        const SizedBox(height: 34),
         SizedBox(
           width: context.screenWidth * 0.72,
           // width: 208,
@@ -45,7 +45,7 @@ class OnboardingViewBody extends StatelessWidget {
             textAlign: TextAlign.center,
           ),
         ),
-        SizedBox(height: 22),
+        const SizedBox(height: 22),
       ],
     );
   }
