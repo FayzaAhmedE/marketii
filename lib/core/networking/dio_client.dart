@@ -5,8 +5,8 @@ class DioClient {
   late Dio dio;
   DioClient(this.dio);
 
-  void init() {
-    dio = Dio(
+  static void init() {
+    Dio(
       BaseOptions(
         baseUrl: ApiConstants.baseUrl,
         receiveDataWhenStatusError: true,
