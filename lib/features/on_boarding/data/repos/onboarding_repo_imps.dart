@@ -13,7 +13,7 @@ class OnboardingRepoImps implements OnboardingRepo {
   }
 
   @override
-  Future<void> setCompleteOnboarding() async{
+  Future<void> setCompleteOnboarding() async {
     await preference.setBool('hasSeen', true);
   }
 }

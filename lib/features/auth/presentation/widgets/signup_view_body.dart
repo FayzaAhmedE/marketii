@@ -25,7 +25,8 @@ class _SignUpViewBodyState extends State<SignUpViewBody> {
           children: [
             Align(
               alignment: Alignment.topCenter,
-              child: Image.asset(AppAssets.logo, width: 187)),
+              child: Image.asset(AppAssets.logo, width: 187),
+            ),
             Align(
               alignment: Alignment.centerLeft,
               child: Text(

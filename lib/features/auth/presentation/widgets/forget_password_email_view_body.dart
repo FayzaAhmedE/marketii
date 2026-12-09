@@ -18,7 +18,7 @@ class ForgetPasswordEmailViewBody extends StatelessWidget {
         mainAxisAlignment: MainAxisAlignment.start,
         crossAxisAlignment: CrossAxisAlignment.center,
         children: [
-          const SizedBox(height:44),
+          const SizedBox(height: 44),
           Image.asset(AppAssets.forgotPasswordEmail),
           const Padding(
             padding: EdgeInsets.symmetric(horizontal: 40, vertical: 22),

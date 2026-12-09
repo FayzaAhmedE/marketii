@@ -16,9 +16,11 @@ class _SplashViewBodyState extends State<SplashViewBody> {
       mainAxisAlignment: MainAxisAlignment.center,
       children: [
         Center(
-          child: Image.asset(AppAssets.logo, 
-          width: context.screenWidth * 0.7,
-          height: context.screenHeight * 0.5,),
+          child: Image.asset(
+            AppAssets.logo,
+            width: context.screenWidth * 0.7,
+            height: context.screenHeight * 0.5,
+          ),
         ),
       ],
     );

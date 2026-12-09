@@ -3,9 +3,7 @@ import 'package:material_ui/material_ui.dart';
 import 'package:pinput/pinput.dart';
 
 class CustomPinputWidget extends StatelessWidget {
-  const CustomPinputWidget({
-    super.key,
-  });
+  const CustomPinputWidget({super.key});
 
   @override
   Widget build(BuildContext context) {

@@ -31,7 +31,7 @@ class _SplashViewState extends State<SplashView> {
     switch (destination) {
       case SplashDestination.onboarding:
         context.go(AppRoutes.onBoarding);
-        
+
       case SplashDestination.login:
         context.go(AppRoutes.login);
     }

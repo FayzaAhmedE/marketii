@@ -1,4 +1,1 @@
-enum SplashDestination {
-  onboarding,
-  login,
-}
+enum SplashDestination { onboarding, login }

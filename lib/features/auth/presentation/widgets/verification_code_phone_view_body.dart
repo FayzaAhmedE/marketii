@@ -42,7 +42,6 @@ class VerificationCodePhoneViewBody extends StatelessWidget {
           const SizedBox(height: 22),
           ResendCodeTimerWidget(seconds: 60, onResend: () {}),
           const SizedBox(height: 22),
-          
         ],
       ),
     );

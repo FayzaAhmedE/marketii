@@ -19,8 +19,8 @@ class PageDotsIndicators extends StatelessWidget {
       padding: const EdgeInsets.symmetric(horizontal: 4),
       child: AnimatedContainer(
         duration: const Duration(milliseconds: 200),
-        width: isActive? 20 : 16,
-        height: isActive? 20 : 16,
+        width: isActive ? 20 : 16,
+        height: isActive ? 20 : 16,
         decoration: BoxDecoration(
           color: isActive ? AppColors.primaryDark : AppColors.lightBlue,
           borderRadius: BorderRadius.circular(999),
