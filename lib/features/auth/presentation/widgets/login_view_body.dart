@@ -8,7 +8,7 @@ import 'package:marketii/core/widgets/custom_elevated_button.dart';
 import 'package:marketii/core/widgets/text_form_field_widget.dart';
 import 'package:marketii/core/widgets/social_media_widget.dart';
 import 'package:marketii/features/auth/data/models/login_request_model.dart';
-import 'package:marketii/features/auth/presentation/utils/validate_form.dart';
+import 'package:marketii/features/auth/presentation/views/utils/validate_form.dart';
 import 'package:marketii/features/auth/presentation/widgets/custom_password_text_field.dart';
 import 'package:marketii/features/auth/presentation/widgets/remember_me_check_box.dart';
 import 'package:material_ui/material_ui.dart';

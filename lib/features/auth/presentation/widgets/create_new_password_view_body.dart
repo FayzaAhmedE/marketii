@@ -5,7 +5,7 @@ import 'package:marketii/core/routing/app_routes.dart';
 import 'package:marketii/core/theme/app_colors.dart';
 import 'package:marketii/core/theme/app_text_styles.dart';
 import 'package:marketii/core/widgets/custom_elevated_button.dart';
-import 'package:marketii/features/auth/presentation/utils/validate_form.dart';
+import 'package:marketii/features/auth/presentation/views/utils/validate_form.dart';
 import 'package:marketii/features/auth/presentation/widgets/custom_password_text_field.dart';
 import 'package:material_ui/material_ui.dart';
 

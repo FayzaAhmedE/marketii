@@ -8,6 +8,7 @@ import 'package:marketii/features/auth/presentation/views/login_view.dart';
 import 'package:marketii/features/auth/presentation/views/signup_view.dart';
 import 'package:marketii/features/auth/presentation/views/verification_code_email_view.dart';
 import 'package:marketii/features/auth/presentation/views/verification_code_phone_view.dart';
+import 'package:marketii/features/home/presentation/views/home_view.dart';
 import 'package:marketii/features/on_boarding/presentation/views/onboarding_view.dart';
 import 'package:marketii/features/splash/presentation/views/splash_view.dart';
 
@@ -73,6 +74,12 @@ abstract final class AppRouter {
         path: AppRoutes.congratulations,
         builder: (context, state) {
           return const CongratulationsView();
+        },
+      ),
+      GoRoute(
+        path: AppRoutes.home,
+        builder: (context, state) {
+          return const HomeView();
         },
       ),
     ],
