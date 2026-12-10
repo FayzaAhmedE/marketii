@@ -1,10 +1,12 @@
 import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:injectable/injectable.dart';
 import 'package:marketii/features/auth/data/models/auth_response/auth_response.dart';
 import 'package:marketii/features/auth/data/models/login_request_model.dart';
 import 'package:marketii/features/auth/data/repos/auth_repository.dart';
 
 part 'login_cubit_state.dart';
 
+@injectable
 class LoginCubit extends Cubit<LoginCubitState> {
   LoginCubit(this.authRepository) : super(LoginCubitInitial());
   AuthRepository authRepository;

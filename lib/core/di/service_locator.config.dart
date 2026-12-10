@@ -10,9 +10,17 @@
 
 // ignore_for_file: no_leading_underscores_for_library_prefixes
 
+import 'package:dio/dio.dart' as _i361;
 import 'package:get_it/get_it.dart' as _i174;
 import 'package:injectable/injectable.dart' as _i526;
 import 'package:marketii/core/di/register_module.dart' as _i289;
+import 'package:marketii/core/networking/dio_client.dart' as _i156;
+import 'package:marketii/features/auth/data/repos/auth_repository.dart'
+    as _i556;
+import 'package:marketii/features/auth/data/repos/auth_repository_impl.dart'
+    as _i324;
+import 'package:marketii/features/auth/presentation/view_model/login_cubit/login_cubit_cubit.dart'
+    as _i253;
 import 'package:marketii/features/on_boarding/data/repos/onboarding_repo.dart'
     as _i754;
 import 'package:marketii/features/on_boarding/data/repos/onboarding_repo_imps.dart'
@@ -34,8 +42,16 @@ extension GetItInjectableX on _i174.GetIt {
       preResolve: true,
     );
     gh.factory<_i240.SplashViewModel>(() => _i240.SplashViewModel());
+    gh.lazySingleton<_i361.Dio>(() => registerModule.dio);
+    gh.lazySingleton<_i156.DioClient>(() => _i156.DioClient(gh<_i361.Dio>()));
     gh.lazySingleton<_i754.OnboardingRepo>(
       () => _i24.OnboardingRepoImps(preference: gh<_i460.SharedPreferences>()),
+    );
+    gh.lazySingleton<_i556.AuthRepository>(
+      () => _i324.AuthRepositoryImpl(gh<_i156.DioClient>()),
+    );
+    gh.factory<_i253.LoginCubit>(
+      () => _i253.LoginCubit(gh<_i556.AuthRepository>()),
     );
     return this;
   }

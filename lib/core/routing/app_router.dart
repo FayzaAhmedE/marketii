@@ -28,15 +28,15 @@ abstract final class AppRouter {
         },
       ),
       GoRoute(
-        path: AppRoutes.signup,
-        builder: (context, state) {
-          return const SignUpView();
-        },
-      ),
-      GoRoute(
         path: AppRoutes.login,
         builder: (context, state) {
           return const LoginView();
+        },
+      ),
+      GoRoute(
+        path: AppRoutes.signup,
+        builder: (context, state) {
+          return const SignUpView();
         },
       ),
       GoRoute(

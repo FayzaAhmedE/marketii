@@ -1,5 +1,6 @@
 import 'package:dartz/dartz.dart';
 import 'package:dio/dio.dart';
+import 'package:injectable/injectable.dart';
 import 'package:marketii/core/constants/api_constants.dart';
 import 'package:marketii/core/errors/failure.dart';
 import 'package:marketii/core/networking/dio_client.dart';
@@ -8,6 +9,7 @@ import 'package:marketii/features/auth/data/models/login_request_model.dart';
 import 'package:marketii/features/auth/data/models/signup_request_model.dart';
 import 'package:marketii/features/auth/data/repos/auth_repository.dart';
 
+@LazySingleton(as: AuthRepository)
 class AuthRepositoryImpl implements AuthRepository {
   final DioClient dioClient;
 

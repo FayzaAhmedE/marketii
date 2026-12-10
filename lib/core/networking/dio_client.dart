@@ -1,21 +1,10 @@
 import 'package:dio/dio.dart';
-import 'package:marketii/core/constants/api_constants.dart';
+import 'package:injectable/injectable.dart';
 
+@lazySingleton
 class DioClient {
   late Dio dio;
   DioClient(this.dio);
-
-  static void init() {
-    Dio(
-      BaseOptions(
-        baseUrl: ApiConstants.baseUrl,
-        receiveDataWhenStatusError: true,
-        connectTimeout: const Duration(seconds: 20),
-        receiveTimeout: const Duration(seconds: 20),
-        headers: {'Content-Type': 'application/json'},
-      ),
-    );
-  }
 
   Future<Response> postData({
     required String endPoint,
