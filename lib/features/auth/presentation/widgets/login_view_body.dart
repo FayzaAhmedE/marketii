@@ -7,42 +7,61 @@ import 'package:marketii/core/theme/app_text_styles.dart';
 import 'package:marketii/core/widgets/custom_elevated_button.dart';
 import 'package:marketii/core/widgets/text_form_field_widget.dart';
 import 'package:marketii/core/widgets/social_media_widget.dart';
+import 'package:marketii/features/auth/data/models/login_request_model.dart';
+import 'package:marketii/features/auth/presentation/utils/validate_form.dart';
 import 'package:marketii/features/auth/presentation/widgets/custom_password_text_field.dart';
 import 'package:marketii/features/auth/presentation/widgets/remember_me_check_box.dart';
 import 'package:material_ui/material_ui.dart';
 
 class LoginViewBody extends StatefulWidget {
   const LoginViewBody({super.key});
-
   @override
-  State<LoginViewBody> createState() => _SignUpViewBodyState();
+  State<LoginViewBody> createState() => _LoginViewBodyState();
 }
 
-class _SignUpViewBodyState extends State<LoginViewBody> {
-  GlobalKey<FormState> key = GlobalKey();
-  bool isObsecurePassword = true;
+class _LoginViewBodyState extends State<LoginViewBody> {
+  final formKey = GlobalKey<FormState>();
+  final emailController = TextEditingController();
+  final passwordController = TextEditingController();
+
+  @override
+  void dispose() {
+    emailController.dispose();
+    passwordController.dispose();
+    super.dispose();
+  }
+
+  void onLoginPressed() {
+    bool isValid = formKey.currentState?.validate() ?? false;
+    if (!isValid) return;
+    final loginModel = LoginRequestModel(
+      email: emailController.text.trim(),
+      password: passwordController.text,
+    );
+    debugPrint(loginModel.toJson().toString());
+  }
 
   @override
   Widget build(BuildContext context) {
     return SafeArea(
       child: SingleChildScrollView(
         child: Form(
+          key: formKey,
+          autovalidateMode: AutovalidateMode.onUserInteractionIfError,
           child: Column(
-            key: key,
             children: [
               Image.asset(AppAssets.logo, width: 272),
-
-              const TextFormFieldWidget(
+              TextFormFieldWidget(
                 hint: AppStrings.usernameOrEmailHint,
                 icon: AppAssets.emailIcon,
+                controller: emailController,
+                validator: ValidateForm.validateEmail,
               ),
 
               CustomPasswordTextField(
                 hint: AppStrings.passwordLabel,
-                onChanged: (value) {},
-                validator: (value) {
-                  return null;
-                },
+                controller: passwordController,
+                validator: ValidateForm.validatePassword,
               ),
 
               Row(
@@ -74,7 +93,7 @@ class _SignUpViewBodyState extends State<LoginViewBody> {
                 text: AppStrings.logIn,
                 bgColor: AppColors.primaryBlue,
                 textColor: AppColors.buttonLabel,
-                onPressed: () {},
+                onPressed: onLoginPressed,
               ),
 
               Padding(

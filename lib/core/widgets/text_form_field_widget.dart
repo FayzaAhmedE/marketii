@@ -13,7 +13,8 @@ class TextFormFieldWidget extends StatelessWidget {
     this.validator,
     this.suffixIcon,
     this.textInputType = TextInputType.text,
-    this.suffixIconColor,
+    this.suffixIconColor, 
+    this.controller,
   });
 
   final String hint;
@@ -25,6 +26,7 @@ class TextFormFieldWidget extends StatelessWidget {
   final String? Function(String?)? validator;
   final TextInputType textInputType;
   final Color? suffixIconColor;
+  final TextEditingController? controller;
 
   @override
   Widget build(BuildContext context) {
@@ -34,6 +36,7 @@ class TextFormFieldWidget extends StatelessWidget {
         keyboardType: textInputType,
         onChanged: onChanged,
         validator: validator,
+        controller: controller,
         obscureText: obscureText,
         style: const TextStyle(color: AppColors.textField),
         decoration: InputDecoration(

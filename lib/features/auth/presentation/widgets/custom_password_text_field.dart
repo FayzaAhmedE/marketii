@@ -8,10 +8,11 @@ class CustomPasswordTextField extends StatefulWidget {
     super.key,
     this.onChanged,
     required this.hint,
-    this.validator,
+    this.validator, this.controller,
   });
   final Function(String)? onChanged;
   final String? Function(String?)? validator;
+  final TextEditingController? controller;
   final String hint;
 
   @override
@@ -31,6 +32,7 @@ class _CustomPasswordTextFieldState extends State<CustomPasswordTextField> {
       obscureText: isObsecurePassword,
       onChanged: widget.onChanged,
       validator: widget.validator,
+      controller: widget.controller,
       onIconPressed: () {
         setState(() {
           isObsecurePassword = !isObsecurePassword;
