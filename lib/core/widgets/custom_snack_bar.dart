@@ -13,7 +13,7 @@ class CustomSnackBar {
     messenger.showSnackBar(
       SnackBar(
         content: Padding(
-          padding: const EdgeInsets.all(8.0),
+          padding: const EdgeInsets.symmetric(horizontal: 8),
           child: Row(
             children: [
               Icon(icon, color: Colors.white),
@@ -36,8 +36,7 @@ class CustomSnackBar {
         backgroundColor: backgroundColor,
         behavior: SnackBarBehavior.floating,
         shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(8)),
-        margin: const EdgeInsets.all(16),
-        duration: const Duration(seconds: 4),
+        duration: const Duration(seconds: 5),
       ),
     );
   }
