@@ -6,6 +6,7 @@ import 'package:marketii/core/theme/app_colors.dart';
 import 'package:marketii/core/theme/app_text_styles.dart';
 import 'package:marketii/core/widgets/custom_elevated_button.dart';
 import 'package:marketii/core/widgets/text_form_field_widget.dart';
+import 'package:marketii/features/auth/presentation/widgets/custom_password_text_field.dart';
 import 'package:material_ui/material_ui.dart';
 
 class CreateNewPasswordViewBody extends StatefulWidget {
@@ -43,20 +44,13 @@ class _CreateNewPasswordViewBodyState extends State<CreateNewPasswordViewBody> {
                 style: AppTextStyles.style12_500.copyWith(fontSize: 12),
               ),
             ),
-            TextFormFieldWidget(
-              hint: AppStrings.passwordLabel,
-              icon: AppAssets.passwordIcon,
-              suffixIcon: isObsecurePassword
-                  ? Icons.visibility_off
-                  : Icons.visibility,
-              suffixIconColor: AppColors.primaryDark,
-              obscureText: isObsecurePassword,
-              onIconPressed: () {
-                setState(() {
-                  isObsecurePassword = !isObsecurePassword;
-                });
-              },
-            ),
+            CustomPasswordTextField(
+                hint: AppStrings.passwordLabel,
+                onChanged: (value) {},
+                validator: (value) {
+                  return null;
+                },
+              ),
             Align(
               alignment: Alignment.centerLeft,
               child: Text(
@@ -64,20 +58,13 @@ class _CreateNewPasswordViewBodyState extends State<CreateNewPasswordViewBody> {
                 style: AppTextStyles.style12_500.copyWith(fontSize: 12),
               ),
             ),
-            TextFormFieldWidget(
-              hint: AppStrings.passwordLabel,
-              icon: AppAssets.passwordIcon,
-              suffixIcon: isObsecureComfirmPassword
-                  ? Icons.visibility_off
-                  : Icons.visibility,
-              suffixIconColor: AppColors.primaryDark,
-              obscureText: isObsecureComfirmPassword,
-              onIconPressed: () {
-                setState(() {
-                  isObsecureComfirmPassword = !isObsecureComfirmPassword;
-                });
-              },
-            ),
+            CustomPasswordTextField(
+                hint: AppStrings.confirmPasswordLabel,
+                onChanged: (value) {},
+                validator: (value) {
+                  return null;
+                },
+              ),
 
             Padding(
               padding: const EdgeInsets.symmetric(vertical: 22),

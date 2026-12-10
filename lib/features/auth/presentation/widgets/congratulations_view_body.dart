@@ -41,7 +41,7 @@ class CongratulationsViewBody extends StatelessWidget {
             bgColor: AppColors.primaryBlue,
             textColor: AppColors.buttonLabel,
             onPressed: () {
-              context.push(AppRoutes.login);
+              context.go(AppRoutes.login);
             },
           ),
         ],
