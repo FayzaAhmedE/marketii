@@ -10,6 +10,7 @@ import 'package:marketii/features/auth/presentation/views/verification_code_emai
 import 'package:marketii/features/auth/presentation/views/verification_code_phone_view.dart';
 import 'package:marketii/features/home/presentation/views/home_view.dart';
 import 'package:marketii/features/on_boarding/presentation/views/onboarding_view.dart';
+import 'package:marketii/features/profile/presentation/views/profile_view.dart';
 import 'package:marketii/features/splash/presentation/views/splash_view.dart';
 
 abstract final class AppRouter {
@@ -80,6 +81,12 @@ abstract final class AppRouter {
         path: AppRoutes.home,
         builder: (context, state) {
           return const HomeView();
+        },
+      ),
+      GoRoute(
+        path: AppRoutes.profile,
+        builder: (context, state) {
+          return const ProfileView();
         },
       ),
     ],

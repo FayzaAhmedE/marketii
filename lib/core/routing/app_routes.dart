@@ -15,5 +15,5 @@ abstract final class AppRoutes {
   static const String notFound = '/notFound';
   static const String favorite = '/favorite';
   static const String search = '/search';
-  static const String profile = '/favorite';
+  static const String profile = '/profile';
 }

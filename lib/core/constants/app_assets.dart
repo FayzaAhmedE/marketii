@@ -14,11 +14,13 @@ abstract final class AppAssets {
   static const String userIcon = '$iconsPath/User_Icon.png';
   static const String passwordIcon = '$iconsPath/Password_Icon.png';
   static const String nameIcon = '$iconsPath/Name_Icon.png';
+  static const String cartIcon = '$iconsPath/Cart_Icon_UIA.png';
 
   static const String ellipseShapeDark = '$imagesPath/ellipse_shape_dark.png';
   static const String ellipseShapeLight = '$imagesPath/ellipse_shape_light.png';
   static const String logo = '$imagesPath/Logo_Splash_Screen.png';
   static const String offer1 = '$imagesPath/Offer 1.png';
+  static const String personPlaceholder = '$imagesPath/user.png';
 
   static const String cartEmpty = '$imagesPath/Illustration_Cart_Empty.png';
   static const String congratulations =

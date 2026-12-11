@@ -1,3 +1,5 @@
+import 'package:go_router/go_router.dart';
+import 'package:marketii/core/routing/app_routes.dart';
 import 'package:material_ui/material_ui.dart';
 
 class HomeView extends StatelessWidget {
@@ -10,6 +12,14 @@ class HomeView extends StatelessWidget {
         title: const Text('Home'),
         centerTitle: true,
         backgroundColor: Colors.deepPurpleAccent,
+      ),
+      body: Center(
+        child: ElevatedButton(
+          onPressed: () {
+            context.push(AppRoutes.profile);
+          },
+          child: const Text('Profile page'),
+        ),
       ),
     );
   }
