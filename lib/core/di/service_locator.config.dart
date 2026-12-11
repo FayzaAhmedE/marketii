@@ -21,6 +21,8 @@ import 'package:marketii/features/auth/data/repos/auth_repository_impl.dart'
     as _i324;
 import 'package:marketii/features/auth/presentation/view_model/login_cubit/login_cubit_cubit.dart'
     as _i253;
+import 'package:marketii/features/auth/presentation/view_model/signup_cubit/sign_up_cubit_cubit.dart'
+    as _i53;
 import 'package:marketii/features/on_boarding/data/repos/onboarding_repo.dart'
     as _i754;
 import 'package:marketii/features/on_boarding/data/repos/onboarding_repo_imps.dart'
@@ -52,6 +54,9 @@ extension GetItInjectableX on _i174.GetIt {
     );
     gh.factory<_i253.LoginCubit>(
       () => _i253.LoginCubit(gh<_i556.AuthRepository>()),
+    );
+    gh.factory<_i53.SignUpCubit>(
+      () => _i53.SignUpCubit(gh<_i556.AuthRepository>()),
     );
     return this;
   }

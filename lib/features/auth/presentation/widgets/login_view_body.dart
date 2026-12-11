@@ -15,7 +15,6 @@ import 'package:marketii/features/auth/presentation/views/utils/validate_form.da
 import 'package:marketii/features/auth/presentation/widgets/custom_password_text_field.dart';
 import 'package:marketii/features/auth/presentation/widgets/remember_me_check_box.dart';
 import 'package:material_ui/material_ui.dart';
-import 'package:modal_progress_hud_nsn/modal_progress_hud_nsn.dart';
 
 class LoginViewBody extends StatefulWidget {
   const LoginViewBody({super.key});
@@ -64,7 +63,7 @@ class _LoginViewBodyState extends State<LoginViewBody> {
             backgroundColor: Colors.green,
             icon: Icons.check_circle_outline,
           );
-          context.go(AppRoutes.home); 
+          context.go(AppRoutes.home);
         }
       },
       builder: (context, state) {
@@ -90,7 +89,7 @@ class _LoginViewBodyState extends State<LoginViewBody> {
                   ),
                   Row(
                     children: [
-                      const RememberMeCheckBox(),
+                      const RememberMeCheckBox(), 
                       Text(
                         AppStrings.rememberMe,
                         style: AppTextStyles.textStyle12_400.copyWith(
@@ -115,29 +114,29 @@ class _LoginViewBodyState extends State<LoginViewBody> {
                   const SizedBox(height: 20),
                   // final isLoading = state is LoginCubitLoading;
 
-SizedBox(
-  width: double.infinity,
-  child: Stack(
-    alignment: Alignment.center,
-    children: [
-      CustomElevatedButton(
-        text: isLoading ? '' : AppStrings.logIn,
-        bgColor: AppColors.primaryBlue,
-        textColor: AppColors.buttonLabel,
-        onPressed: isLoading ? (){} : onLoginPressed,
-      ),
-      if (isLoading)
-        const SizedBox(
-          width: 22,
-          height: 22,
-          child: CircularProgressIndicator(
-            strokeWidth: 2.4,
-            color: AppColors.buttonLabel,
-          ),
-        ),
-    ],
-  ),
-),
+                  SizedBox(
+                    width: double.infinity,
+                    child: Stack(
+                      alignment: Alignment.center,
+                      children: [
+                        CustomElevatedButton(
+                          text: isLoading ? '' : AppStrings.logIn,
+                          bgColor: AppColors.primaryBlue,
+                          textColor: AppColors.buttonLabel,
+                          onPressed: isLoading ? () {} : onLoginPressed,
+                        ),
+                        if (isLoading)
+                          const SizedBox(
+                            width: 22,
+                            height: 22,
+                            child: CircularProgressIndicator(
+                              strokeWidth: 2.4,
+                              color: AppColors.buttonLabel,
+                            ),
+                          ),
+                      ],
+                    ),
+                  ),
                   Padding(
                     padding: const EdgeInsets.symmetric(vertical: 12),
                     child: Align(
