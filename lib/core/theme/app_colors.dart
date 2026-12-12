@@ -9,6 +9,7 @@ abstract final class AppColors {
   static const Color textField = Color(0xff929BAB);
   static const Color buttonLabel = Color(0xFFFFFFFF);
   static const Color iconsColor = Color(0xff67687E);
+  static const Color deviderColor = Color(0xffDCDDE0);
   static const Color textSecondary = Color(0xff51526C);
   static const Color surface = Color(0xFFFFFFFF);
 

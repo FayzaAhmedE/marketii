@@ -27,6 +27,8 @@ import 'package:marketii/features/on_boarding/data/repos/onboarding_repo.dart'
     as _i754;
 import 'package:marketii/features/on_boarding/data/repos/onboarding_repo_imps.dart'
     as _i24;
+import 'package:marketii/features/profile/presentation/view_model/theme_cubit/theme_cubit.dart'
+    as _i830;
 import 'package:marketii/features/splash/presentation/view_model/splash_view_model.dart'
     as _i240;
 import 'package:shared_preferences/shared_preferences.dart' as _i460;
@@ -45,6 +47,7 @@ extension GetItInjectableX on _i174.GetIt {
     );
     gh.factory<_i240.SplashViewModel>(() => _i240.SplashViewModel());
     gh.lazySingleton<_i361.Dio>(() => registerModule.dio);
+    gh.lazySingleton<_i830.ThemeCubit>(() => _i830.ThemeCubit());
     gh.lazySingleton<_i156.DioClient>(() => _i156.DioClient(gh<_i361.Dio>()));
     gh.lazySingleton<_i754.OnboardingRepo>(
       () => _i24.OnboardingRepoImps(preference: gh<_i460.SharedPreferences>()),

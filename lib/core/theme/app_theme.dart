@@ -14,11 +14,11 @@ abstract final class AppTheme {
   );
   static final ThemeData appDarkTheme = ThemeData(
     brightness: Brightness.dark,
+    scaffoldBackgroundColor: Colors.black,
     colorScheme: const ColorScheme.dark(
       primary: Colors.white,
       error: AppColors.danger,
     ),
     fontFamily: AppAssets.poppinsFont,
-    scaffoldBackgroundColor: AppColors.surface,
   );
 }
